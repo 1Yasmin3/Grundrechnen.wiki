@@ -5,7 +5,7 @@ Start:
 GitHub Repository anlegen
 Visual Studio Code einrichten
 
-Meilenstein
+# Meilenstein
 Benutzername erfassen
 Addition normal von zwei Zahlen bis 100
 Dazu musst Du zwei Zufallszahlen erstellen.
@@ -14,43 +14,43 @@ Wenn falsch korrekte Lösung ausgeben.
 Anzahl richtig und falsch nach 10 Versuchen ausgeben.
 Zahlbereich festlegen
 
-Meilenstein
+# Meilenstein
 Funktionen
 
-Meilenstein
+# Meilenstein
 Erstelle ein Auswahlmenü, derzeit haben wir nur "Addition normal"
 * Addition normal
 
-Meilenstein
+# Meilenstein
 Addition Gedächtnis mit mehreren Zahlen. Die Anzahl sollt der Nutzer eingeben maximal 5 Zahlen.
 Hinzufügen zum Auswahlmenü
 
-Meilenstein
+# Meilenstein
 Addition, aber es wird nur eine Zahl gezeigt.
 D.h. Du muss den Inhalt vom Bildschirm alle 5 Sekunden löschen.
 
-Meilenstein
+# Meilenstein
 Python Version prüfen
 Hilfe zum Programmstart
 Generalle Strukture
 
-Meilenstein
+# Meilenstein
 Fehlerbehebung
 
-Meilenstein
+# Meilenstein
 Multiplication
 
-Meilenstein
+# Meilenstein
 Subtraktion
 
-Meilenstein
+# Meilenstein
 Division
 
-Meilenstein
+# Meilenstein
 Highscore in Datei schreiben
 
-Meilenstein
+# Meilenstein
 Brower Nutzung
 
-Meilenstein
+# Meilenstein
 Datenbank für Benutzerdaten und Highscore
